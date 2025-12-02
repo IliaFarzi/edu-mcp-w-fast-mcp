@@ -1,0 +1,2 @@
+pip install -q arxiv mcp
+npx @modelcontextprotocol/inspector python research_server.py
